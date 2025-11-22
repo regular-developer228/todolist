@@ -1,0 +1,41 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: rgb(71, 203, 203);
+  color: black;
+  margin: 0;
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: #FFF;
+  width: 600px;
+  padding: 20px;
+  border: 1px solid #a9a9a9;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 1);
+  border-radius: 6px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.load-form button[type="submit"] {
+  background-color: rgb(71, 203, 203);
+  padding: 10px 16px;
+  border: 3px dashed rgb(39, 136, 104);
+  border-radius: 6px;
+  flex: 0;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.load-form button[type="submit"]:hover {
+  background-color: rgb(45, 160, 122);
+  color: white;
+}
